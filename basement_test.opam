@@ -15,12 +15,12 @@ run-test: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "basement"
-  "core"
-  "expect_test_helpers_base"
-  "expect_test_helpers_core"
-  "ppx_jane"
-  "dune"                     {>= "3.17.0"}
+  "basement" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "expect_test_helpers_base" {>= "v0.18~" & < "v0.19~"}
+  "expect_test_helpers_core" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Tests for Basement"
